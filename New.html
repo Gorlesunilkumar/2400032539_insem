@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Sortable Table Output</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .sort-table {
+            width: 60%;
+            border-collapse: collapse; /* Borders */
+            margin: 20px auto;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Borders and padding for all cells */
+        .sort-table th, 
+        .sort-table td {
+            border: 1px solid #ccc; /* Borders */
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* Header styling */
+        .sort-table th {
+            background-color: #f0f0f0;
+            /* Cursor is styled as 'default' since it's not actually clickable/sortable in pure HTML/CSS */
+            cursor: default; 
+            font-weight: bold;
+        }
+
+        /* Alternating row colors */
+        .sort-table tbody tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+        .sort-table tbody tr:nth-child(odd) {
+            background-color: white;
+        }
+
+        /* Hover effects */
+        .sort-table tbody tr:hover {
+            background-color: #e8e8e8;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Employee Data Table (Static)</h2>
+
+    <table class="sort-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alice</td>
+                <td>Sales</td>
+                <td>$50,000</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>HR</td>
+                <td>$65,000</td>
+            </tr>
+            <tr>
+                <td>Charlie</td>
+                <td>Engineering</td>
+                <td>$90,000</td>
+            </tr>
+            <tr>
+                <td>Diana</td>
+                <td>Sales</td>
+                <td>$55,000</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
